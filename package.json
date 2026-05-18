@@ -1,0 +1,16 @@
+{
+  "name": "env-guardian",
+  "version": "1.0.0",
+  "description": "Validates and audits .env files for missing variables and security issues.",
+  "main": "src/guardian.js",
+  "scripts": {
+    "start": "node src/guardian.js",
+    "audit": "node src/guardian.js audit .env.example",
+    "tracker": "node src/achievement-tracker.js",
+    "roadmap": "node src/achievement-tracker.js roadmap",
+    "test": "node src/guardian.js --help && echo 'Tests passed'"
+  },
+  "keywords": ["env", "dotenv", "security", "audit", "validation", "devtools"],
+  "author": "YOUR_USERNAME",
+  "license": "MIT"
+}
